@@ -9,7 +9,7 @@
 [![Tests](https://img.shields.io/github/actions/workflow/status/pixel-clover/ocelot/tests.yml?label=tests&style=flat&labelColor=282c34&logo=github)](https://github.com/pixel-clover/ocelot/actions/workflows/tests.yml)
 [![Code Coverage](https://img.shields.io/codecov/c/github/pixel-clover/ocelot?label=coverage&style=flat&labelColor=282c34&logo=codecov)](https://codecov.io/gh/pixel-clover/ocelot)
 [![Play Online](https://img.shields.io/badge/play%20online-browser-507ec6?style=flat&labelColor=282c34&logo=webassembly)](https://pixel-clover.github.io/ocelot/)
-[![Docker](https://img.shields.io/badge/docker-ghcr.io-507ec6?style=flat&labelColor=282c34&logo=docker)](https://github.com/orgs/pixel-clover/packages/container/package/ocelot-web)
+[![Docker](https://img.shields.io/badge/docker-ghcr.io-507ec6?style=flat&labelColor=282c34&logo=docker)](https://github.com/pixel-clover/ocelot/packages/container/package/ocelot-web)
 [![Release](https://img.shields.io/github/release/pixel-clover/ocelot.svg?label=release&style=flat&labelColor=282c34&logo=github)](https://github.com/pixel-clover/ocelot/releases/latest)
 [![License](https://img.shields.io/badge/license-MIT-007ec6?label=license&style=flat&labelColor=282c34&logo=open-source-initiative)](https://github.com/pixel-clover/ocelot/blob/main/LICENSE)
 
@@ -68,7 +68,7 @@ project's [release page](https://github.com/pixel-clover/ocelot/releases).
 ##### B. Web
 
 You can download and use the latest pre-built Docker image for the web version of Ocelot from
-[GHCR](https://github.com/orgs/pixel-clover/packages/container/package/ocelot-web):
+[GHCR](https://github.com/pixel-clover/ocelot/packages/container/package/ocelot-web):
 
 ```bash
 docker run -d -p 8085:80 --rm ghcr.io/pixel-clover/ocelot-web:latest
